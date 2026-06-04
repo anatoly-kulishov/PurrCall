@@ -4,8 +4,11 @@
   "description": "PurrCall — meeting reminders with a cat mascot",
   "type": "module",
   "scripts": {
-    "dev": "vite dev",
+    "dev": "node scripts/tauri-run.mjs dev",
+    "dev:web": "vite dev",
     "build": "vite build",
+    "build:desktop": "node scripts/tauri-run.mjs build",
+    "start": "node scripts/tauri-run.mjs dev",
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "tauri": "tauri"
